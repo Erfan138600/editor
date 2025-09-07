@@ -1,0 +1,14 @@
+D:\New folder\bin\Release\net6.0-windows\ImageEditor.exe
+D:\New folder\bin\Release\net6.0-windows\ImageEditor.deps.json
+D:\New folder\bin\Release\net6.0-windows\ImageEditor.runtimeconfig.json
+D:\New folder\bin\Release\net6.0-windows\ImageEditor.dll
+D:\New folder\bin\Release\net6.0-windows\ImageEditor.pdb
+D:\New folder\obj\Release\net6.0-windows\ImageEditor.GeneratedMSBuildEditorConfig.editorconfig
+D:\New folder\obj\Release\net6.0-windows\ImageEditor.AssemblyInfoInputs.cache
+D:\New folder\obj\Release\net6.0-windows\ImageEditor.AssemblyInfo.cs
+D:\New folder\obj\Release\net6.0-windows\ImageEditor.csproj.CoreCompileInputs.cache
+D:\New folder\obj\Release\net6.0-windows\ImageEditor.dll
+D:\New folder\obj\Release\net6.0-windows\refint\ImageEditor.dll
+D:\New folder\obj\Release\net6.0-windows\ImageEditor.pdb
+D:\New folder\obj\Release\net6.0-windows\ImageEditor.genruntimeconfig.cache
+D:\New folder\obj\Release\net6.0-windows\ref\ImageEditor.dll
